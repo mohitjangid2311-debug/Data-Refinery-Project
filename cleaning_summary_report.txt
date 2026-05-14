@@ -1,0 +1,33 @@
+==================================================
+E-COMMERCE DATA CLEANING SUMMARY REPORT
+Generated on: 2026-05-14 12:09:02
+==================================================
+
+1. DATASET OVERVIEW
+--------------------
+Total Products Processed: 1000
+Total Features (Columns): 6
+
+2. CATEGORY BREAKDOWN
+--------------------
+ - Furniture: 200 products
+ - Electronics: 188 products
+ - Appliances: 188 products
+ - Footwear: 185 products
+ - Accessories: 185 products
+ - Unknown: 54 products
+
+3. PRICE STATISTICS (INR)
+--------------------
+ Average Price: ₹19852.12
+ Maximum Price: ₹49977.00
+ Minimum Price: ₹0.10
+
+4. SELLER PERFORMANCE (Avg Rating)
+--------------------
+ - ShoeMart: 3.09 / 5.0
+ - TechStore: 3.04 / 5.0
+ - GadgetHub: 3.03 / 5.0
+ - ElectroWorld: 3.02 / 5.0
+ - HomeGoods: 3.00 / 5.0
+ - FurniturePlus: 2.96 / 5.0
